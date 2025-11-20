@@ -55,7 +55,7 @@ const bordeRelleno = new Ingrediente('Borde relleno de queso', 1.20);
 const marguerita = new Pizza('Marguerita', 9.30, ['Tomate', 'Mozzarella', 'Albahaca']);
 const prosciutto = new Pizza('Prosciutto', 12.00, ['Tomate', 'Mozzarella', 'Jamón dulce', 'oregano']);
 const proscciutoFungi = new Pizza('Prosciutto e funghi', 12.50, ['Tomate', 'Mozzarella', 'Jamón dulce','Champiñones', 'oregano']);
-const cuattroStagioni = new Pizza('4 stagioni', 12.50, ['Tomate', 'Mozzarella', 'Jamón dulce','Champiñones','alcachofas','olivas', 'oregano']);
+const cuattroStagioni = new Pizza('4 stagionii', 12.50, ['Tomate', 'Mozzarella', 'Jamón dulce','Champiñones','alcachofas','olivas', 'oregano']);
 
 
 const miPedido = new Ticket(proscciutoFungi, [atun, premium, premium, barbacoa]);
